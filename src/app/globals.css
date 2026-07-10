@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #e11d48;
+  --primary-dark: #9f1239;
+  --accent: #f43f5e;
+  --bg: #09090b;
+  --card: #18181b;
+  --muted: #27272a;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.findo-gradient {
+  background: linear-gradient(135deg, #e11d48 0%, #9f1239 100%);
+}
+
+.profile-card {
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), 
+              box-shadow 0.2s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.profile-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.glass {
+  background: rgba(24, 24, 27, 0.95);
+  backdrop-filter: blur(12px);
+}
+
+.nav-link {
+  transition: color 0.1s ease;
+}
+
+.nav-link:hover {
+  color: #fb7185;
+}
+
+.match-badge {
+  background: linear-gradient(90deg, #e11d48, #f43f5e);
+}
+
+.premium-badge {
+  background: linear-gradient(to right, #eab308, #f59e0b);
+  color: #18181b;
+}
+
+.filter-btn {
+  transition: all 0.1s ease;
+}
+
+.filter-btn.active {
+  background-color: #e11d48;
+  color: white;
+  border-color: #e11d48;
+}
+
+.profile-photo {
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover .profile-photo {
+  transform: scale(1.03);
+}
+
+.modal {
+  animation: modalPop 0.2s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.message-bubble {
+  max-width: 75%;
+}
+
+.like-btn {
+  transition: all 0.2s ease;
+}
+
+.like-btn.liked {
+  color: #e11d48;
+  transform: scale(1.1);
+}
+
+.singles-grid {
+  scrollbar-width: none;
+}
+
+.singles-grid::-webkit-scrollbar {
+  display: none;
+}
